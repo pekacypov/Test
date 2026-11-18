@@ -37,6 +37,20 @@
 
 ---
 
+### 🧪 Задачи по лабораторным
+
+<p align="center">
+  <img src="https://img.shields.io/badge/%D0%9B%D0%A01-Pascal%208%20%C2%B7%20Python%208-blue?style=flat-square" alt="ЛР1" />
+  <img src="https://img.shields.io/badge/%D0%9B%D0%A02-Pascal%208%20%C2%B7%20Python%208-blue?style=flat-square" alt="ЛР2" />
+  <img src="https://img.shields.io/badge/%D0%9B%D0%A03-Pascal%2021%20%C2%B7%20Python%2021-blue?style=flat-square" alt="ЛР3" />
+  <img src="https://img.shields.io/badge/%D0%9B%D0%A04-Pascal%2016%20%C2%B7%20Python%2016-blue?style=flat-square" alt="ЛР4" />
+  <img src="https://img.shields.io/badge/%D0%9B%D0%A05-Pascal%2018%20%C2%B7%20Python%2018-blue?style=flat-square" alt="ЛР5" />
+  <img src="https://img.shields.io/badge/%D0%9B%D0%A06-Pascal%2015%20%C2%B7%20Python%2015-blue?style=flat-square" alt="ЛР6" />
+  <img src="https://img.shields.io/badge/%D0%9B%D0%A07-Pascal%2017%20%C2%B7%20Python%2017-blue?style=flat-square" alt="ЛР7" />
+</p>
+
+---
+
 ### 📚 Лабораторные работы
 
 Код лежит в папке [`Лабораторные`](./Лабораторные): внутри каждой ЛР есть подпапки `Pascal` и `Python`.
