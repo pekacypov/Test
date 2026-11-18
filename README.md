@@ -27,12 +27,12 @@
 ### 📊 Статистика
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=pekacypov&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="Статистика GitHub" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pekacypov&layout=compact&theme=tokyonight&hide_border=true" alt="Топ языков" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=pekacypov&locale=ru&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="Статистика GitHub" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pekacypov&locale=ru&layout=compact&theme=tokyonight&hide_border=true" alt="Топ языков" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=pekacypov&repo=Test&theme=tokyonight&hide_border=true" alt="Репозиторий Test" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=pekacypov&locale=ru&repo=Test&theme=tokyonight&hide_border=true" alt="Репозиторий Test" />
 </p>
 
 ---
