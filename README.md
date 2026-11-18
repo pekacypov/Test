@@ -24,17 +24,16 @@
 
 ---
 
-### 📋 Сводная таблица
+### 📊 Статистика
 
-| № ЛР | Тема | Статус | Комментарии |
-| :---: | :--- | :---: | :--- |
-| 1 | [Линейные алгоритмы](./Лабораторные/ЛР1) | ✅ Сдано | |
-| 2 | [Ветвление](./Лабораторные/ЛР2) | ✅ Сдано | |
-| 3 | [Циклы с предусловием и постусловием](./Лабораторные/ЛР3) | ❌ Не сдано | |
-| 4 | [Вложенные циклы](./Лабораторные/ЛР4) | ❌ Не сдано | |
-| 5 | [Одномерные массивы](./Лабораторные/ЛР5) | — | |
-| 6 | [Двумерные массивы](./Лабораторные/ЛР6) | — | |
-| 7 | [Строки](./Лабораторные/ЛР7) | — | |
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=pekacypov&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="Статистика GitHub" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pekacypov&layout=compact&theme=tokyonight&hide_border=true" alt="Топ языков" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=pekacypov&repo=Test&theme=tokyonight&hide_border=true" alt="Репозиторий Test" />
+</p>
 
 ---
 
