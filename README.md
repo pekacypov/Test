@@ -53,20 +53,18 @@
 
 ### 📚 Лабораторные работы
 
-Код лежит в папке [`Лабораторные`](./Лабораторные): внутри каждой ЛР есть подпапки `Pascal` и `Python`.
-
-| № | Работа | Pascal | Python | Статус |
+| № | Тема | Pascal | Python | Статус |
 | :---: | :--- | :---: | :---: | :---: |
-| 1 | Лабораторная работа 1 | [📁 8 задач](./Лабораторные/ЛР1/Pascal) | [📁 8 задач](./Лабораторные/ЛР1/Python) | ✅ Сдано |
-| 2 | Лабораторная работа 2 | [📁 8 задач](./Лабораторные/ЛР2/Pascal) | [📁 8 задач](./Лабораторные/ЛР2/Python) | ✅ Сдано |
-| 3 | Лабораторная работа 3 | [📁 21 задача](./Лабораторные/ЛР3/Pascal) | [📁 21 задача](./Лабораторные/ЛР3/Python) | ❌ Не сдано |
-| 4 | Лабораторная работа 4 | [📁 16 задач](./Лабораторные/ЛР4/Pascal) | [📁 16 задач](./Лабораторные/ЛР4/Python) | ❌ Не сдано |
-| 5 | Одномерные массивы | [📁 18 задач](./Лабораторные/ЛР5/Pascal) | [📁 18 задач](./Лабораторные/ЛР5/Python) | — |
-| 6 | Двумерные массивы | [📁 15 задач](./Лабораторные/ЛР6/Pascal) | [📁 15 задач](./Лабораторные/ЛР6/Python) | — |
-| 7 | Строки | [📁 17 задач](./Лабораторные/ЛР7/Pascal) | [📁 17 задач](./Лабораторные/ЛР7/Python) | — |
+| 1️⃣ | **Линейные алгоритмы** | <a href="./Лабораторные/ЛР1/Pascal"><img src="https://img.shields.io/badge/Pascal-8%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87-orange?style=flat-square" alt="Pascal 8 задач" /></a> | <a href="./Лабораторные/ЛР1/Python"><img src="https://img.shields.io/badge/Python-8%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87-blue?style=flat-square" alt="Python 8 задач" /></a> | <img src="https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%81%D0%B4%D0%B0%D0%BD%D0%BE-brightgreen?style=flat-square" alt="Статус сдано" /> |
+| 2️⃣ | **Ветвление** | <a href="./Лабораторные/ЛР2/Pascal"><img src="https://img.shields.io/badge/Pascal-8%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87-orange?style=flat-square" alt="Pascal 8 задач" /></a> | <a href="./Лабораторные/ЛР2/Python"><img src="https://img.shields.io/badge/Python-8%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87-blue?style=flat-square" alt="Python 8 задач" /></a> | <img src="https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%81%D0%B4%D0%B0%D0%BD%D0%BE-brightgreen?style=flat-square" alt="Статус сдано" /> |
+| 3️⃣ | **Циклы с предусловием и постусловием** | <a href="./Лабораторные/ЛР3/Pascal"><img src="https://img.shields.io/badge/Pascal-21%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87-orange?style=flat-square" alt="Pascal 21 задач" /></a> | <a href="./Лабораторные/ЛР3/Python"><img src="https://img.shields.io/badge/Python-21%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87-blue?style=flat-square" alt="Python 21 задач" /></a> | <img src="https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%BD%D0%B5%20%D1%81%D0%B4%D0%B0%D0%BD%D0%BE-red?style=flat-square" alt="Статус не сдано" /> |
+| 4️⃣ | **Вложенные циклы** | <a href="./Лабораторные/ЛР4/Pascal"><img src="https://img.shields.io/badge/Pascal-16%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87-orange?style=flat-square" alt="Pascal 16 задач" /></a> | <a href="./Лабораторные/ЛР4/Python"><img src="https://img.shields.io/badge/Python-16%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87-blue?style=flat-square" alt="Python 16 задач" /></a> | <img src="https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%BD%D0%B5%20%D1%81%D0%B4%D0%B0%D0%BD%D0%BE-red?style=flat-square" alt="Статус не сдано" /> |
+| 5️⃣ | **Одномерные массивы** | <a href="./Лабораторные/ЛР5/Pascal"><img src="https://img.shields.io/badge/Pascal-18%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87-orange?style=flat-square" alt="Pascal 18 задач" /></a> | <a href="./Лабораторные/ЛР5/Python"><img src="https://img.shields.io/badge/Python-18%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87-blue?style=flat-square" alt="Python 18 задач" /></a> | <img src="https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%BD%D0%B5%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%B5%D0%BD%D0%BE-lightgrey?style=flat-square" alt="Статус не проверено" /> |
+| 6️⃣ | **Двумерные массивы** | <a href="./Лабораторные/ЛР6/Pascal"><img src="https://img.shields.io/badge/Pascal-15%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87-orange?style=flat-square" alt="Pascal 15 задач" /></a> | <a href="./Лабораторные/ЛР6/Python"><img src="https://img.shields.io/badge/Python-15%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87-blue?style=flat-square" alt="Python 15 задач" /></a> | <img src="https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%BD%D0%B5%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%B5%D0%BD%D0%BE-lightgrey?style=flat-square" alt="Статус не проверено" /> |
+| 7️⃣ | **Строки** | <a href="./Лабораторные/ЛР7/Pascal"><img src="https://img.shields.io/badge/Pascal-17%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87-orange?style=flat-square" alt="Pascal 17 задач" /></a> | <a href="./Лабораторные/ЛР7/Python"><img src="https://img.shields.io/badge/Python-17%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87-blue?style=flat-square" alt="Python 17 задач" /></a> | <img src="https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%BD%D0%B5%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%B5%D0%BD%D0%BE-lightgrey?style=flat-square" alt="Статус не проверено" /> |
 
 <p align="center">
-  <sub>Статусы: ❌ не сдано · ✅ сдано · ⏳ на проверке</sub>
+  <img src="https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%81%D0%B4%D0%B0%D0%BD%D0%BE-brightgreen?style=flat-square" alt="Статус сдано" /> <img src="https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%BD%D0%B5%20%D1%81%D0%B4%D0%B0%D0%BD%D0%BE-red?style=flat-square" alt="Статус не сдано" /> <img src="https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%BD%D0%B5%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%B5%D0%BD%D0%BE-lightgrey?style=flat-square" alt="Статус не проверено" />
 </p>
 
 ---
