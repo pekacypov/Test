@@ -59,10 +59,20 @@
 | 5️⃣ | **Одномерные массивы** | — | — | <img src="https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%BD%D0%B5%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%B5%D0%BD%D0%BE-lightgrey?style=flat-square" alt="Статус не проверено" /> |  |
 | 6️⃣ | **Двумерные массивы** | — | — | <img src="https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%BD%D0%B5%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%B5%D0%BD%D0%BE-lightgrey?style=flat-square" alt="Статус не проверено" /> |  |
 | 7️⃣ | **Строки** | — | — | <img src="https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%BD%D0%B5%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%B5%D0%BD%D0%BE-lightgrey?style=flat-square" alt="Статус не проверено" /> |  |
-| дкр2 | | — | — | <img src="https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%BD%D0%B5%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%B5%D0%BD%D0%BE-lightgrey?style=flat-square" alt="Статус не проверено" /> |  |
 <p align="center">
   <img src="https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%81%D0%B4%D0%B0%D0%BD%D0%BE-brightgreen?style=flat-square" alt="Статус сдано" /> <img src="https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%BD%D0%B5%20%D1%81%D0%B4%D0%B0%D0%BD%D0%BE-red?style=flat-square" alt="Статус не сдано" /> <img src="https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%BE-blue?style=flat-square" alt="Статус: решение добавлено" />
 </p>
+
+---
+
+### 📝 Домашние контрольные работы (ДКР)
+
+| № | Тема | Отчёт | Статус | Комментарии учителя |
+| :---: | :--- | :---: | :---: | :--- |
+| 1️⃣ | **Вычисление значения функции** | <a href="./ДКР/ДКР1/Отчёт_ДКР1.docx">📄 Открыть</a> | <img src="https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%81%D0%B4%D0%B0%D0%BD%D0%BE-brightgreen?style=flat-square" alt="Статус сдано" /> | |
+| 2️⃣ | **ДКР 2** | <a href="./ДКР/ДКР2/Otchet_DKR2%20(2).docx">📄 Открыть</a> | <img src="https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%BD%D0%B5%20%D1%81%D0%B4%D0%B0%D0%BD%D0%BE-red?style=flat-square" alt="Статус не сдано" /> | |
+
+<sub>Статус можно менять в интерактивной таблице <a href="./dkr-status.html">dkr-status.html</a> (открыть через GitHub Pages, так как GitHub не запускает кнопки прямо в README).</sub>
 
 ---
 
@@ -84,7 +94,7 @@
 <details>
 <summary><b>ДКР 2</b></summary>
 
-<p align="center"><i>Работа ещё не загружена в репозиторий.</i></p>
+<p align="center"><a href="./ДКР/ДКР2/Otchet_DKR2%20(2).docx">📄 Открыть отчёт (.docx)</a></p>
 
 </details>
 
