@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ДКР — статус сдачи</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --card: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --green: #2ea043;
+      --red: #da3633;
+      --blue: #1f6feb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    .wrap { max-width: 900px; margin: 0 auto; }
+    h1 { font-size: 1.6rem; margin: 0 0 6px; }
+    .subtitle { color: var(--muted); margin: 0 0 24px; }
+
+    .legend {
+      display: flex; gap: 16px; flex-wrap: wrap;
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 10px; padding: 12px 16px; margin-bottom: 20px;
+      font-size: 0.9rem; color: var(--muted);
+    }
+    .legend span { display: inline-flex; align-items: center; gap: 6px; }
+    .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+
+    table {
+      width: 100%; border-collapse: collapse;
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 10px; overflow: hidden;
+    }
+    th, td {
+      padding: 14px 16px; text-align: left;
+      border-bottom: 1px solid var(--border); vertical-align: middle;
+    }
+    th { background: #21262d; font-size: 0.85rem; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+    tr:last-child td { border-bottom: none; }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .badge {
+      display: inline-block; padding: 4px 12px; border-radius: 999px;
+      font-size: 0.85rem; font-weight: 600; color: #fff; min-width: 120px; text-align: center;
+    }
+    .badge.done { background: var(--green); }
+    .badge.todo { background: var(--red); }
+
+    button.toggle {
+      cursor: pointer; border: 1px solid var(--border); background: #21262d;
+      color: var(--text); padding: 6px 12px; border-radius: 6px; font-size: 0.85rem;
+    }
+    button.toggle:hover { border-color: var(--muted); }
+
+    .note { margin-top: 18px; font-size: 0.85rem; color: var(--muted); line-height: 1.5; }
+    .reset { margin-top: 12px; background: none; border: none; color: var(--muted); cursor: pointer; text-decoration: underline; font-size: 0.85rem; padding: 0; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Домашние контрольные работы (ДКР)</h1>
+  <p class="subtitle">Нажмите кнопку в колонке «Действие», чтобы сменить статус.</p>
+
+  <!-- Легенда: что означают цвета -->
+  <div class="legend">
+    <span><i class="dot" style="background:var(--green)"></i> Сдано — работа проверена/принята</span>
+    <span><i class="dot" style="background:var(--red)"></i> Не сдано — работа ещё не сдана</span>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>№</th>
+        <th>Тема</th>
+        <th>Отчёт</th>
+        <th>Статус</th>
+        <th>Действие</th>
+      </tr>
+    </thead>
+    <tbody id="dkr-body"></tbody>
+  </table>
+
+  <p class="note">
+    Чтобы добавить новую ДКР или изменить стартовый статус, отредактируйте массив
+    <code>DKR_LIST</code> в файле <code>dkr-status.html</code> (раздел &lt;script&gt; внизу).
+    Статус <b>по умолчанию</b> задаётся полем <code>status</code>: <code>"done"</code> — сдано, <code>"todo"</code> — не сдано.
+    Нажатие кнопки сохраняется в браузере.
+  </p>
+  <button class="reset" id="reset">Сбросить до исходных статусов</button>
+</div>
+
+<script>
+  // =====================================================================
+  // СПИСОК ДКР. Каждая строка — одна работа.
+  //   id      — уникальный номер (не повторять)
+  //   topic   — тема работы
+  //   report  — путь к файлу отчёта в репозитории
+  //   status  — стартовый статус: "done" (сдано) или "todo" (не сдано)
+  // =====================================================================
+  const DKR_LIST = [
+    {
+      id: 1,
+      topic: "Вычисление значения функции",
+      report: "ДКР/ДКР1/Отчёт_ДКР1.docx",
+      status: "done"   // ДКР 1 — сдано
+    },
+    {
+      id: 2,
+      topic: "ДКР 2",
+      report: "ДКР/ДКР2/Otchet_DKR2%20(2).docx",
+      status: "todo"   // ДКР 2 — не сдано
+    }
+  ];
+
+  // Ключ для сохранения статусов в браузере
+  const STORAGE_KEY = "dkr-status-v1";
+
+  // Читаем сохранённые статусы (если есть), иначе берём стартовые
+  function loadStatuses() {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null");
+    const result = {};
+    DKR_LIST.forEach(d => {
+      result[d.id] = (saved && saved[d.id]) || d.status;
+    });
+    return result;
+  }
+
+  function saveStatuses(statuses) {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(statuses));
+  }
+
+  let statuses = loadStatuses();
+
+  // Рисуем таблицу заново по текущим статусам
+  function render() {
+    const body = document.getElementById("dkr-body");
+    body.innerHTML = "";
+
+    DKR_LIST.forEach(d => {
+      const isDone = statuses[d.id] === "done";
+
+      const tr = document.createElement("tr");
+      tr.innerHTML = `
+        <td>${d.id}</td>
+        <td>${d.topic}</td>
+        <td><a href="${d.report}" target="_blank">📄 Открыть</a></td>
+        <td><span class="badge ${isDone ? "done" : "todo"}">${isDone ? "Сдано" : "Не сдано"}</span></td>
+        <td><button class="toggle" data-id="${d.id}">
+          ${isDone ? "Отметить как не сдано" : "Отметить как сдано"}
+        </button></td>
+      `;
+      body.appendChild(tr);
+    });
+  }
+
+  // Клик по кнопке: переключаем статус
+  document.getElementById("dkr-body").addEventListener("click", e => {
+    const btn = e.target.closest("button.toggle");
+    if (!btn) return;
+    const id = btn.dataset.id;
+    statuses[id] = statuses[id] === "done" ? "todo" : "done";
+    saveStatuses(statuses);
+    render();
+  });
+
+  // Сброс к стартовым статусам из DKR_LIST
+  document.getElementById("reset").addEventListener("click", () => {
+    localStorage.removeItem(STORAGE_KEY);
+    statuses = loadStatuses();
+    render();
+  });
+
+  render();
+</script>
+</body>
+</html>
