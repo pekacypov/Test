@@ -73,6 +73,7 @@
 | :---: | :--- | :---: | :---: | :--- |
 | 1️⃣ | **Вычисление значения функции** | <a href="./ДКР/ДКР1/Отчёт_ДКР1.docx">📄 Открыть</a> | <img src="https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%81%D0%B4%D0%B0%D0%BD%D0%BE-brightgreen?style=flat-square" alt="Статус сдано" /> | |
 | 2️⃣ | **ДКР 2** | <a href="./ДКР/ДКР2/Otchet_DKR2_.docx">📄 Открыть</a> | <img src="https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%BD%D0%B5%20%D1%81%D0%B4%D0%B0%D0%BD%D0%BE-red?style=flat-square" alt="Статус не сдано" /> | |
+| 3️⃣ | **ДКР 3** | <a href="./ДКР/ДКР3/Otchet_DKR2_Variant5_Potkin.docx">📄 Открыть</a> | <img src="https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%BD%D0%B5%20%D1%81%D0%B4%D0%B0%D0%BD%D0%BE-red?style=flat-square" alt="Статус не сдано" /> | |
 
 <!-- Как читать таблицу: колонка "Отчёт" — ссылка на файл работы, колонка "Статус" — значок.
      Зелёный значок = сдано, красный = не сдано. -->
