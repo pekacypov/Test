@@ -1,5 +1,5 @@
-<h1 align="center">Привет 👋, меня зовут Поткин Никита Иванович</h1>
-<h3 align="center">🎓 Студент ВятГУ · ИСПк 206</h3>
+<h1 align="center">Привет 👋, меня зовут Никита Поткин</h1>
+<h3 align="center">🎓 Студент ВятГУ · группа ИСПк 206</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=500&lines=Учусь+программировать;Люблю+код+и+кофе;Всегда+готов+к+новому" alt="Typing SVG" />
@@ -15,12 +15,11 @@
 
 ### 🧑‍💻 Обо мне
 
-- 🎓 Учусь в **Вятском государственном университете**
-- 💻 Специальность: **ИСПк 206**
-- 🌱 Сейчас изучаю: **Python, Pascal**
+- 🎓 Учусь в **Вятском государственном университете**, группа **ИСПк 206**
+- 🌱 Сейчас изучаю: **Python и Pascal**
 - 🎯 Цель: **получить диплом и стать программистом**
 - 📍 Город: **Киров**
-- ⚡ Факт обо мне: **люблю играть в компьютерные игры и заниматься спортом**
+- ⚡ Увлечения: **компьютерные игры и спорт**
 
 ---
 
@@ -59,7 +58,6 @@
 | 5️⃣ | **Одномерные массивы** | — | — | <img src="https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%BD%D0%B5%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%B5%D0%BD%D0%BE-lightgrey?style=flat-square" alt="Статус не проверено" /> |  |
 | 6️⃣ | **Двумерные массивы** | — | — | <img src="https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%BD%D0%B5%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%B5%D0%BD%D0%BE-lightgrey?style=flat-square" alt="Статус не проверено" /> |  |
 | 7️⃣ | **Строки** | — | — | <img src="https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%BD%D0%B5%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%B5%D0%BD%D0%BE-lightgrey?style=flat-square" alt="Статус не проверено" /> |  |
-| дкр2 | | — | — | <img src="https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%BD%D0%B5%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%B5%D0%BD%D0%BE-lightgrey?style=flat-square" alt="Статус не проверено" /> |  |
 <p align="center">
   <img src="https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%81%D0%B4%D0%B0%D0%BD%D0%BE-brightgreen?style=flat-square" alt="Статус сдано" /> <img src="https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%BD%D0%B5%20%D1%81%D0%B4%D0%B0%D0%BD%D0%BE-red?style=flat-square" alt="Статус не сдано" /> <img src="https://img.shields.io/badge/%D0%A1%D1%82%D0%B0%D1%82%D1%83%D1%81-%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%BE-blue?style=flat-square" alt="Статус: решение добавлено" />
 </p>
@@ -84,12 +82,13 @@
 <details>
 <summary><b>ДКР 2</b></summary>
 
-<p align="center"><i>Работа ещё не загружена в репозиторий.</i></p>
+<p align="center"><a href="./ДКР/ДКР2/Otchet_DKR2%20(2).docx">📄 Открыть отчёт (.docx)</a></p>
+<p align="center"><i>Превью и схемы для этой работы пока не добавлены.</i></p>
 
 </details>
 
 ---
 
 <p align="center">
-  <sub>✨ Спасибо, что заглянули в профиль!</sub>
+  <sub>✨ Спасибо, что заглянули в профиль! Буду рад обратной связи.</sub>
 </p>
