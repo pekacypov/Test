@@ -1,8 +1,8 @@
 uses GraphABC;
 const
-  ax = 80;  ay = 462;     // левая точка траектории
-  bx = 340; by = 2;       // вершина
-  cx = 600; cy = 462;     // правая точка
+  ax = 80;  ay = 462;     
+  bx = 340; by = 2;      
+  cx = 600; cy = 462;     
 var
   t: integer;
   x, y: real;
@@ -26,14 +26,14 @@ end;
 begin
   SetWindowSize(650, 500);
   LockDrawing;
-  // вверх по левой стороне: чёрный квадрат
+  
   for t := 0 to 150 do
   begin
     x := ax + (bx - ax) * t / 150;
     y := ay + (by - ay) * t / 150;
     Frame(x, y, clBlack);
   end;
-  // вниз по правой стороне: серый квадрат
+  
   for t := 0 to 150 do
   begin
     x := bx + (cx - bx) * t / 150;
