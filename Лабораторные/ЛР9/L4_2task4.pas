@@ -1,8 +1,13 @@
 uses GraphABC;
-var r: integer;
+var i, r: integer;
 begin
   SetWindowSize(600, 400);
   SetPenColor(clBlue);
-  for r := 1 to 20 do
-    Circle(300, 200, r * 10);
+  r := 150;
+  for i :=1 to 20 do
+  begin
+    Circle(300,250,r);
+    r := r-10;
+   end;
 end.
+
