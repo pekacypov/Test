@@ -1,16 +1,21 @@
 uses GraphABC;
-var i, j: integer;
+
+var
+  row, col, x1, y1, size: integer;
+
 begin
-  SetWindowSize(450, 450);
-  SetPenColor(clBlack);
-  for i := 0 to 7 do
-    for j := 0 to 7 do
+  size := 40;
+  for row := 0 to 7 do
+    for col := 0 to 7 do
     begin
-      if (i + j) mod 2 = 0 then
+      x1 := 50 + col * size;
+      y1 := 50 + row * size;
+
+      if (row + col) mod 2 = 0 then
         SetBrushColor(clWhite)
       else
         SetBrushColor(clBlack);
-      FillRectangle(50 + j * 50, 50 + i * 50,
-                    100 + j * 50, 100 + i * 50);
+
+      Rectangle(x1, y1, x1 + size, y1 + size);
     end;
 end.
