@@ -2,7 +2,7 @@
   f, t: text;
   line: string;
 begin
-  { исходный файл для проверки }
+  
   assign(f, 'text.txt');
   rewrite(f);
   writeln(f, 'первая');
