@@ -3,7 +3,7 @@
   line: string;
   k, n, i: integer;
 begin
-  { исходный файл для проверки }
+  
   assign(f, 'text.txt');
   rewrite(f);
   writeln(f, '0line');
@@ -15,7 +15,7 @@ begin
   write('K = ');
   readln(k);
 
-  { считаем количество строк }
+  
   n := 0;
   reset(f);
   while not eof(f) do
