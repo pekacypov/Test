@@ -3,7 +3,7 @@
   x, mx, mn: integer;
   first: boolean;
 begin
-  { исходный файл для проверки }
+  
   assign(f, 'input.txt');
   rewrite(f);
   writeln(f, 14);
