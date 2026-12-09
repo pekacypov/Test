@@ -3,7 +3,6 @@
   x: real;
   i: integer;
 begin
-  { исходный файл: числа записываются программно }
   assign(f, 'real.dat');
   rewrite(f);
   for i := 1 to 7 do
