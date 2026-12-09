@@ -3,7 +3,7 @@
   x, mn, mx: real;
   i, imn, imx: integer;
 begin
-  { исходный файл: числа записываются программно }
+  
   assign(f, 'real.dat');
   rewrite(f);
   x := 4.5;  write(f, x);
@@ -13,7 +13,7 @@ begin
   x := 5.0;  write(f, x);
   close(f);
 
-  { ищем минимум и максимум вместе с их номерами }
+  
   reset(f);
   read(f, x);
   mn := x;  imn := 0;
@@ -35,7 +35,7 @@ begin
     end;
   end;
 
-  { меняем местами: на место минимума пишем максимум и наоборот }
+  
   seek(f, imn);
   write(f, mx);
   seek(f, imx);
