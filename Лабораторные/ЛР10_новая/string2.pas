@@ -5,7 +5,7 @@ var
   s: str;
   i, max: integer;
 begin
-  { исходный файл: строки записываются программно }
+  
   assign(f, 'strings.dat');
   rewrite(f);
   s := 'abcde';      write(f, s);
@@ -15,7 +15,7 @@ begin
   s := 'abc';        write(f, s);
   close(f);
 
-  { находим наибольшую длину }
+  
   max := 0;
   reset(f);
   while not eof(f) do
@@ -25,7 +25,7 @@ begin
       max := length(s);
   end;
 
-  { идём с конца файла к началу (обратный порядок) }
+  
   assign(g, 'result.dat');
   rewrite(g);
   for i := filesize(f) - 1 downto 0 do
