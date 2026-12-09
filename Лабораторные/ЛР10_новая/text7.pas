@@ -1,11 +1,11 @@
-﻿{ Ровно 5 делителей имеют только числа вида p^4, где p - простое }
+
 var
   f: text;
   n, sum, p4: int64;
   p, d: integer;
   prime: boolean;
 begin
-  { входной файл для проверки }
+  
   assign(f, 'z3.in');
   rewrite(f);
   writeln(f, 2015);
