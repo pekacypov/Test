@@ -25,7 +25,7 @@ begin
     while not eof(f) do
     begin
       read(f, c);
-      { b - локальный максимум, если больше обоих соседей }
+      
       if (b > a) and (b > c) then
       begin
         res := b;
