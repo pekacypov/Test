@@ -4,7 +4,6 @@
   found: boolean;
   i: integer;
 begin
-  { исходный файл: числа записываются программно }
   assign(f, 'real.dat');
   rewrite(f);
   a := 1;  write(f, a);
