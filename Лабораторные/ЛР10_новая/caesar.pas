@@ -4,7 +4,6 @@
   i, k: integer;
   c: char;
 begin
-  { входной файл для проверки }
   assign(f_in, 'p.in');
   rewrite(f_in);
   writeln(f_in, 3);
