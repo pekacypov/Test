@@ -1,0 +1,5 @@
+s = input()
+print(f"Длина: {len(s)}")
+print(f"Первый: {s[0]}")
+print(f"Последний: {s[-1]}")
+print(f"Верхний регистр: {s.upper()}")
