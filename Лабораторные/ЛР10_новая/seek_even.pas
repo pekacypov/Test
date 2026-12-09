@@ -4,7 +4,7 @@
   s: string;
   i: integer;
 begin
-  { исходный файл: символы записываются программно }
+  
   s := 'abcdefgh';
   assign(f, 'chars.dat');
   rewrite(f);
@@ -15,7 +15,7 @@ begin
   end;
   close(f);
 
-  { позиции считаем с единицы: 2, 4, 6, ... - это номера 1, 3, 5, ... в файле }
+  
   reset(f);
   c := '!';
   i := 1;
