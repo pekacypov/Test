@@ -4,7 +4,7 @@
   s: string;
   i, pos, cnt: integer;
 begin
-  { исходный файл: символы записываются программно }
+  
   s := 'pascal file string1';
   assign(f, 'chars.dat');
   rewrite(f);
@@ -15,7 +15,7 @@ begin
   end;
   close(f);
 
-  { находим номер последнего пробела }
+  
   pos := 0;
   cnt := 0;
   reset(f);
@@ -28,7 +28,7 @@ begin
   end;
   close(f);
 
-  { переписываем всё, что стоит до последнего пробела }
+  
   assign(t, 'temp.dat');
   reset(f);
   rewrite(t);
